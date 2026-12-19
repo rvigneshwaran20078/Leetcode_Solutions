@@ -46,7 +46,7 @@ class Balanced_Idx_3862{
 
 //Problem Statement: Given an array of integers, find the index where the sum of the elements to the left of that index is equal to the sum of the elements to the right of that index. 
 // If no such index exists, return -1.
-//Problem Link: https://leetcode.com/problems/find-pivot-index/
+//Problem Link:https://leetcode.com/problems/find-the-smallest-balanced-index/description/
 
 
 //Solved date:18/12/26
