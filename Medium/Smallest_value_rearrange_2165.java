@@ -58,3 +58,11 @@ class Smallest_value_rearrange_2165{
 
     }
 }
+
+
+//Solved date:23/12/2026
+
+//Problem link:https://leetcode.com/problems/smallest-value-of-the-rearranged-number/description/
+
+//This problem is based on rearranging the digits of a given number to form the smallest possible value. 
+// The solution involves counting the frequency of each digit and then constructing the smallest number based on the frequency count, taking care to handle leading zeros and negative numbers appropriately.
